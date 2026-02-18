@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>HomePage- SavannahStore</title>
+    
+    {% load static  %}
+
+    <style>
+        h1{
+            text-align: center;
+            color: gold;
+        
+
+
+        }
+
+
+
+
+    </style>
+    
+    
+</head>
+<body>
+<h1>Welcome To SavannahStore </h1>
+
+<a href="{% url 'services' % }">View Services</a>
+<a href="{% url 'gallery' % }">See Products</a>
+
+
+
+
+<p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci commodi debitis nobis reprehenderit sequi ut voluptas! Culpa doloribus esse ex fuga impedit minima nam neque, obcaecati repellendus sed vitae voluptate?</span><span>Ad consequatur dignissimos eaque eum natus neque nesciunt optio qui reiciendis repudiandae! Ad at dicta doloremque ex expedita incidunt labore molestias, mollitia, nesciunt odio ratione recusandae similique tempora voluptate, voluptatum!</span><span>Blanditiis magnam praesentium quisquam saepe tenetur. Adipisci aliquam deleniti eaque ipsam iusto quis temporibus. Assumenda consectetur consequatur consequuntur est ex facere facilis hic iusto libero quaerat quidem tempora, vel voluptatum.</span><span>Adipisci assumenda doloremque excepturi modi odio sint tenetur voluptates. Amet aperiam consectetur earum ex, illum laborum maiores minima nihil non nulla saepe, soluta ullam? Ad earum hic magnam natus quos.</span><span>Aliquam autem deleniti doloremque esse laborum modi. Dolore dolores eaque in incidunt inventore nisi voluptas? Animi aspernatur eveniet exercitationem fugiat fugit magni minima similique. Expedita inventore libero nam optio voluptatibus?</span></p>
+
+<img src="{% static 'assets/CAR1.jpg' %}" alt="">
+<img src="{% static 'assets/download (9).jpg'  %}" alt="">
+<img src="{% static 'assets/Cinematic Aviation Inspiration  Sky Wallpaper.jpg' %}" alt="">
+<img src="{% static 'assets/CESSNA_CITATION CJ4, Jet-Aircraft_.jpg' %}" alt="">
+<img src="{% static 'assets/download (11).jpg' %}" alt="">
+<img src="{% static 'assets/download (12).jpg' %}" alt="">
+
+
+
+</body>
+</html>
